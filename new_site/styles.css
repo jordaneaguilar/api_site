@@ -531,10 +531,6 @@ h2 {
   border-radius: 12px;
   background: #e8f4ff;
 }
-.carrier-help-icon {
-  color: var(--blue);
-  font-size: 30px;
-}
 .carrier-help h3 {
   margin: 25px 0 12px;
   font: 700 25px/1.2 var(--font);
@@ -611,10 +607,6 @@ h2 {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.12em;
-}
-.art-bottom span {
-  font-size: 22px;
-  color: #4b9bbb;
 }
 .about-copy h2 {
   margin: 22px 0;
@@ -804,9 +796,6 @@ h2 {
   font-weight: 800;
   letter-spacing: 0.13em;
 }
-.contact-details-heading span {
-  font-size: 25px;
-}
 .contact-item {
   padding: 21px 0;
   border-bottom: 1px solid #ffffff30;
@@ -823,7 +812,7 @@ h2 {
   letter-spacing: 0.12em;
 }
 .contact-item a {
-  font: 400 19px/1.45 var(--font);
+  font: 700 19px/1.45 var(--font);
   text-decoration: none;
 }
 .contact-item a:hover {
@@ -914,11 +903,6 @@ h2 {
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 12px;
-}
-.footer-star {
-  color: var(--blue);
-  font-size: 16px;
-  margin-left: 5px;
 }
 .back-to-top {
   position: fixed;
