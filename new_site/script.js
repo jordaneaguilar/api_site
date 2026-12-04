@@ -52,6 +52,8 @@ if (
     ".hero-visual",
     ".section-heading",
     ".coverage-card",
+    ".contractors-copy",
+    ".contractors-image",
     ".carrier-list-wrap",
     ".carrier-help",
     ".about-art",

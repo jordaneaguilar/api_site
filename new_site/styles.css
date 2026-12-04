@@ -334,7 +334,7 @@ h2 em {
 
 /* Shared section spacing and product cards */
 .section {
-  padding: 112px 0;
+  padding: 96px 0;
 }
 .section-heading {
   display: flex;
@@ -463,6 +463,29 @@ h2 {
 .coverage-foot a {
   color: var(--blue);
   font-weight: 700;
+}
+
+/* Contractor specialty */
+.contractors-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 8%;
+}
+.contractors-copy h2 {
+  margin: 22px 0;
+}
+.contractors-copy > p {
+  max-width: 430px;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.contractors-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
 }
 
 /* Carrier cards */
@@ -732,7 +755,7 @@ h2 {
 
 /* Contact and map */
 .contact {
-  padding: 100px 0;
+  padding: 88px 0;
 }
 .contact-panel {
   display: grid;
@@ -761,13 +784,26 @@ h2 {
   font-size: 14px;
   line-height: 1.7;
 }
-.button-white {
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 18px;
+}
+.button-white {
   background: #fff;
   color: var(--ink);
 }
 .button-white:hover {
   background: #dceff5;
+}
+.button-outline {
+  box-shadow: inset 0 0 0 1px #fff;
+  background: transparent;
+  color: #fff;
+}
+.button-outline:hover {
+  background: #ffffff20;
 }
 .contact-intro .contact-privacy {
   margin: 17px 0 0;
@@ -990,6 +1026,7 @@ h2 {
     font-size: 12px;
   }
   .nav-wrap {
+    height: auto;
     min-height: 72px;
     flex-wrap: wrap;
     gap: 12px;
@@ -1079,7 +1116,7 @@ h2 {
     max-height: 230px;
   }
   .section {
-    padding: 75px 0;
+    padding: 65px 0;
   }
   .section-heading {
     align-items: start;
@@ -1097,6 +1134,10 @@ h2 {
   }
   .coverage-card a {
     margin-top: 8px;
+  }
+  .contractors-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
   }
   .carrier-layout {
     grid-template-columns: 1fr;
@@ -1118,7 +1159,7 @@ h2 {
     gap: 35px;
   }
   .contact {
-    padding: 60px 0;
+    padding: 54px 0;
   }
   .contact-panel {
     grid-template-columns: 1fr;
@@ -1194,11 +1235,13 @@ h2 {
     animation: reveal-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
   .hero-copy.reveal-in,
+  .contractors-copy.reveal-in,
   .about-art.reveal-in,
   .questions-intro.reveal-in {
     animation-name: reveal-left;
   }
   .hero-visual.reveal-in,
+  .contractors-image.reveal-in,
   .about-copy.reveal-in,
   .question-list.reveal-in {
     animation-name: reveal-right;
